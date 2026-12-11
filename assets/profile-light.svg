@@ -45,7 +45,7 @@
 
   <text x="348" y="72" class="user">sleepyyhctrr@github</text>
   <text x="348" y="86" class="sep">───────────────────────────────</text>
-  <text x="348" y="104" class="k">field</text><text x="434" y="104" class="dim">:</text><text x="448" y="104" class="v">Data Engineering &amp; AI</text><text x="348" y="126" class="k">focus</text><text x="434" y="126" class="dim">:</text><text x="448" y="126" class="v">AI Agents · ML · Automation</text><text x="348" y="148" class="k">stack</text><text x="434" y="148" class="dim">:</text><text x="448" y="148" class="v">Python · SQL · TypeScript · Git</text><text x="348" y="170" class="k">repos</text><text x="434" y="170" class="dim">:</text><text x="448" y="170" class="v">1 public</text><text x="348" y="192" class="k">commits</text><text x="434" y="192" class="dim">:</text><text x="448" y="192" class="v">3</text><text x="348" y="214" class="k">stars</text><text x="434" y="214" class="dim">:</text><text x="448" y="214" class="v">0</text><text x="348" y="236" class="k">status</text><text x="434" y="236" class="dim">:</text><text x="448" y="236" class="v">building &amp; shipping</text>
+  <text x="348" y="104" class="k">field</text><text x="434" y="104" class="dim">:</text><text x="448" y="104" class="v">Data Engineering &amp; AI</text><text x="348" y="126" class="k">focus</text><text x="434" y="126" class="dim">:</text><text x="448" y="126" class="v">AI Agents · ML · Automation</text><text x="348" y="148" class="k">stack</text><text x="434" y="148" class="dim">:</text><text x="448" y="148" class="v">Python · SQL · TypeScript · Git</text><text x="348" y="170" class="k">repos</text><text x="434" y="170" class="dim">:</text><text x="448" y="170" class="v">1 public</text><text x="348" y="192" class="k">commits</text><text x="434" y="192" class="dim">:</text><text x="448" y="192" class="v">4</text><text x="348" y="214" class="k">stars</text><text x="434" y="214" class="dim">:</text><text x="448" y="214" class="v">0</text><text x="348" y="236" class="k">status</text><text x="434" y="236" class="dim">:</text><text x="448" y="236" class="v">building &amp; shipping</text>
   <rect x="348" y="264" width="20" height="10" rx="2" fill="#0a0a0a"/><rect x="374" y="264" width="20" height="10" rx="2" fill="#404040"/><rect x="400" y="264" width="20" height="10" rx="2" fill="#737373"/><rect x="426" y="264" width="20" height="10" rx="2" fill="#a3a3a3"/><rect x="452" y="264" width="20" height="10" rx="2" fill="#d4d4d4"/><rect x="478" y="264" width="20" height="10" rx="2" fill="#e5e5e5"/>
 
   <line x1="20" y1="292" x2="820" y2="292" stroke="#e5e5e5" stroke-width="1"/>
@@ -78,5 +78,5 @@
   <rect x="20" y="462" width="800" height="24" rx="5" fill="#f6f6f6" stroke="#d4d4d4" stroke-width="1"/>
   <text x="32" y="478" class="status-badge">[0:github]</text>
   <text x="114" y="478" class="status-text">1:fastfetch  2:tmux*</text>
-  <text x="808" y="478" text-anchor="end" class="status-text">sync 2026-12-10 UTC</text>
+  <text x="808" y="478" text-anchor="end" class="status-text">sync 2026-12-11 UTC</text>
 </svg>
