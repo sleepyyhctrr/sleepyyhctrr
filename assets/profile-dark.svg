@@ -78,5 +78,5 @@
   <rect x="20" y="462" width="800" height="24" rx="5" fill="#111111" stroke="#262626" stroke-width="1"/>
   <text x="32" y="478" class="status-badge">[0:github]</text>
   <text x="114" y="478" class="status-text">1:fastfetch  2:tmux*</text>
-  <text x="808" y="478" text-anchor="end" class="status-text">sync 2026-12-11 UTC</text>
+  <text x="808" y="478" text-anchor="end" class="status-text">sync 2026-12-12 UTC</text>
 </svg>
